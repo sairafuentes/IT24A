@@ -95,7 +95,7 @@ map.on('click', e => {
 // Get Current Weather and Forecast
 
 async function getWeatherByCoordinates(lat, lon) {
-    document.getElementById("locationResult").innerHTML = "Loading weather...";
+    document.getElementById("locationResult").innerHTML = "⏳Loading weather...";
 
     try {
         const url = `https://api.openweathermap.org/data/2.5/`;
